@@ -1,0 +1,20 @@
+{
+  "appId": "com.ourstory.app",
+  "appName": "OUR STORY",
+  "webDir": "dist",
+  "backgroundColor": "#070910",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#070910",
+      "androidScaleType": "CENTER_CROP",
+      "splashFullScreen": true,
+      "splashImmersive": true,
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#070910"
+    }
+  }
+}
